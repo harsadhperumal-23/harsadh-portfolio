@@ -503,7 +503,7 @@ button { cursor: pointer; }
 
 .hero.section { min-height: min(820px, calc(100svh - 76px)); grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 5vw, 72px); padding-block: clamp(56px, 8vw, 104px); }
 .hero-copy { grid-column: span 7; align-self: center; }
-.hero h1 { max-width: 11ch; margin: 20px 0 22px; font-size: clamp(3.2rem, 6.3vw, 6.1rem); line-height: .96; letter-spacing: -.075em; font-weight: 700; }
+.hero h1 { max-width: 12ch; margin: 20px 0 22px; font-size: clamp(3.2rem, 6.3vw, 6.1rem); line-height: 1.02; letter-spacing: -.03em; word-spacing: .04em; font-weight: 700; }
 .hero-intro { max-width: 52ch; color: var(--muted); font-size: clamp(1.02rem, 1.5vw, 1.2rem); line-height: 1.6; }
 .eyebrow { margin-bottom: 12px; color: var(--color-signal-ink); font-family: var(--font-body); font-size: .76rem; font-weight: 700; letter-spacing: .035em; text-transform: none; }
 .eyebrow-pill { min-height: 40px; gap: 10px; border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 7px 14px; background: var(--surface); color: var(--text); font-size: .86rem; font-weight: 600; }

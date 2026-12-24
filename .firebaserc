@@ -1,5 +1,16 @@
 {
   "projects": {
     "default": "harsadh-ux-portfolio"
-  }
+  },
+  "targets": {
+    "harsadh-ux-portfolio": {
+      "hosting": {
+        "portfolio": [
+          "harsadh-ux",
+          "harsadhperumal"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
